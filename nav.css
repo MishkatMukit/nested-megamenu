@@ -1,0 +1,32 @@
+nav ul{
+    display: flex;
+    
+}
+nav li{
+    list-style: none;
+    margin-right: 20px;
+    padding: 10px;
+    margin: 1px;
+
+}
+nav li a{
+    text-decoration: none;
+    padding: 6px;
+    color: black;
+}
+nav li :hover{
+    background-color: rgb(130, 216, 0) ;
+    border-radius: 5px;
+}
+nav li .dropdown{
+    display: none;
+    background-color: rgba(172, 255, 47, 0.54);
+    position: absolute;
+    padding: 2px;
+    padding-right: 2px ;
+    margin-top: 6px;
+    margin-left: 6px;
+}
+nav li:hover > .dropdown{
+    display: block;
+}

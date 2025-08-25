@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form</title>
+    <link rel="stylesheet" href="nav.css">
+    <style>
+        label{
+            display: block;
+            margin-bottom: 10px;
+        }
+    </style>
+</head>
+<body>
+        <header>
+        <nav>
+            <ul>
+                <li><a href="media.html">Media</a></li>
+                <li><a href="form.html">Form</a></li>
+                <li><a href="table.html">Table</a></li>
+                <li><a href="blog.html">Blog</a></li>
+                <li><a href="">MegaMenue</a>
+                    <ul class="dropdown">
+                        <li><a href="media.html">Media</a></li>
+                <li><a href="form.html">Form</a></li>
+                <li><a href="table.html">Table</a></li>
+                <li><a href="blog.html">Blog</a></li>
+                    </ul>
+                </li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <section>
+            <h2> Please Fill up the form!</h2>
+            <form action="">
+                <label for="name">Your Name :
+                    <input id="name" type="text" placeholder="Enter your name ">
+                </label>
+                <label for="email">Your Email :
+                    <input id="email" type="email" placeholder="Enter Email">
+                </label>
+                <label  for="Phone">Your phone :
+                    <input id="phone" type="text" placeholder="Enter phone number">
+                </label>
+                <fieldset>
+                    <legend>Pick one pitha</legend>
+                    <label for="chitoy">
+                        <input name="pitha" id="chitoy" type="radio" >
+                        Chitoy
+                    </label>
+                    <label for="Vapa">
+                        <input name="pitha" id="Vapa" type="radio" >
+                        Vapa
+                    </label>
+                    <label for="puli">
+                        <input name="pitha" id="puli" type="radio" >
+                        Puli
+                    </label>
+                </fieldset>
+                <fieldset>
+                    <legend>Pick one or more Vorta</legend>
+                    <label for="shorisha">
+                        <input type="checkbox" name="vorta" id="shorisha">
+                        Shorisha
+                    </label>
+                    <label for="shutki">
+                        <input type="checkbox" name="vorta" id="shutki">
+                        Shutki
+                    </label>
+                    <label for="morich">
+                        <input type="checkbox" name="vorta" id="morich">
+                        Morich
+                    </label>
+                </fieldset>
+                <fieldset>
+                    <legend>
+                        special instruction
+                    </legend>
+                    <textarea name="" id="" cols="30" rows="4"></textarea>
+                </fieldset>
+                <input type="reset" value="reset">
+                <input type="submit" value="">
+            </form>
+        </section>
+
+    </main>
+    <footer>
+        
+    </footer>
+</body>
+</html>
